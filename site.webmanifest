@@ -1,0 +1,16 @@
+{
+ "name": "AI Interview Concept Trainer",
+ "short_name": "AI Interview Concept Tra",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#FFF1E6",
+ "theme_color": "#FFF1E6",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
