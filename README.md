@@ -2,8 +2,8 @@
 
 Master AI concepts before the interview.
 
-## Live Production App
-https://aiinterview.productbyronee.me/
+🚀 **Live Interactive Demo:** [Launch App](https://aiinterview.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Who it helps
 AI PM and engineering candidates. Candidates know buzzwords, freeze on follow-up questions.
