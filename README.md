@@ -7,6 +7,8 @@ Practise AI interview concepts with structured explanations, examples and readin
 
 ![AI Interview Concept Trainer practice dashboard with concept card and readiness score](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 Practise AI interview concepts with structured explanations, examples and readiness scoring.
